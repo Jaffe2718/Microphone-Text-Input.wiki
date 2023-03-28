@@ -1,7 +1,7 @@
 Welcome to the Fabric-Microphone-Text-Input wiki!
 
 Categories:
-- [Development Guide]()
+- [Developer Guide]()
 > - [1.0.x vs 1.1.x]()
 > - [How to start secondary development]()
 > - [How to  download acoustic models]()
