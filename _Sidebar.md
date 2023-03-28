@@ -1,7 +1,7 @@
 # [Home](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/wiki)
 - ## [Developer Guide](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/wiki/Developer-Guide)
 > - ### [1.0.x vs 1.1.x](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/wiki/1.0.x-vs-1.1.x)
-> - ### [How to start secondary development]()
+> - ### [How to start secondary development](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/wiki/How-to-start-secondary-development)
 > - ### [How to  download acoustic models]()
 > - ### [Reference and compilation problems with third-party libraries]()
 > - ### [Text garble and computer encoding problem solving ideas]()
