@@ -10,7 +10,7 @@
 > - #### [How to  download acoustic models]()
 > - #### [Reference and compilation problems with third-party libraries]()
 > - #### [Text garble and computer encoding problem solving ideas]()
-- ### [User Guide]()
+- ### [User Guide](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/wiki/User-Guide)
 > - #### [Mod installation]()
 > - #### [Mod configuration (Basic)]()
 > - #### [Module Configuration (Advanced)]()
