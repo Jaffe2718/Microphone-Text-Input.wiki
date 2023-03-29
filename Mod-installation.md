@@ -4,6 +4,9 @@ Fabric Microphone Text Input is a mod for Minecraft that allows players to input
 ## Preparation in advance
 No matter which version of the module is used, a suitable version of Minecraft is required(for specific information, please consult [Modernth](https://modrinth.com/mod/microphone-text-input/versions#all-versions)). Therefore, you must install the appropriate version of the Minecraft Java Edition client with Fabric Loader (it is recommended to adapt to the latest stable version of the current Minecraft version). It is recommended that you download and install it from the [FabricMC](https://fabricmc.net/use/installer/) official website or from your third-party launcher.
 
+Both versions of `Fabric Microphone Text Input Mod` require the `Fabric API` as a dependency. Please download and install it from [Modrinth](https://modrinth.com/mod/fabric-api) in the mods folder of the corresponding version of your Minecraft installation directory, or you can download and automatically install the `Fabric API` using a third-party launcher.
+
 ## For 1.0.x
+
 
 ## For 1.1.x
