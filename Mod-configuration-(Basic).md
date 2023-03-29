@@ -15,6 +15,17 @@ It is recommended that you extract the folder of this acoustic model to `... min
 ![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/blob/1.1.0-1.19.2/doc/wiki/extract_example.png)
 
 ## Configuring acoustic model in the game (required)
+1. Launch Minecraft and enter the game;
+2. Click the `Mods` button in the main menu;
+3. Click the `settings button` of the Fabric Microphone Text Input mod, 
+![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/blob/1.1.0-1.19.2/doc/ModSettingBtn.png) 
+then you will enter the configuration UI of `Fabric Microphone Text Input Mod`;
+4. Fill the absolute path of the language model like this:
+![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/blob/1.1.0-1.19.2/doc/Config_abs_path.png)
+and save your configuration.
+5. Restart Minecraft and enter the game.
+6. Enter a world of game and press `V` to recognize the text and automatically send as a chat message.
+
 
 ## What's more?
 For more infomation, please read this wiki [Module-Configuration-(Advanced)](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/wiki/Module-Configuration-(Advanced))
