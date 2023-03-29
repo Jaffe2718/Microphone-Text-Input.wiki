@@ -11,7 +11,7 @@ Unzip the entire acoustic model folder to the appropriate path, remember this pa
 ![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/blob/1.1.0-1.19.2/doc/wiki/extract.png)
 
 ### Follow-up Steps
-Since this mod uses the MidlightLib mod library as a dependent setting library, you need to enter the absolute path of the model you downloaded in the Minecraft mod settings of the developer's game debugging mode, which is identical to the Minecraft setting method of the user. Alternatively, as a developer, you can also modify the 'run/config/mcmti.json' in the Minecraft debug run path, there is an example:
+Since this mod uses the MidlightLib mod library as a dependent setting library, you need to enter the absolute path of the model you downloaded in the Minecraft mod settings of the developer's game debugging mode, which is identical to the Minecraft setting method of the user. Alternatively, as a developer, you can also modify the `run/config/mcmti.json` in the Minecraft debug run path, there is an example:
 ``` json
 {
   "acousticModelPath": "absolute/path/to/your/acoustic/model",
