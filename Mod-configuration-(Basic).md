@@ -10,7 +10,7 @@ After downloading, you need to extract the entire folder of the acoustic model i
 
 ![images](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/blob/1.1.0-1.19.2/doc/wiki/extract.png)
 
-It is recommended that you extract the folder of this acoustic model to `... minecraft\versions\YOUR_ GAME_ VERSION\.mcmti\models`, if the folders do not exist, you can create them, here is an example:
+It is recommended that you extract the folder of this acoustic model to `...\.minecraft\versions\YOUR_ GAME_ VERSION\.mcmti\models`, if the folders do not exist, you can create them, here is an example:
 
 ![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/blob/1.1.0-1.19.2/doc/wiki/extract_example.png)
 
