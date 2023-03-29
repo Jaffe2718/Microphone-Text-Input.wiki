@@ -1,7 +1,7 @@
 ## The output is messy code may refer to the default encoding for your project, IDE, or system
 Sometimes, due to some factors such as inconsistent or incorrect computer text encoding, the chat output may be garbled. Here is a case where a message originally from UTF-8 encoded speech recognition for simplified Chinese text is forcibly decoded using GBK encoding, resulting in garbled code.
 
-![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/tree/1.1.0-1.19.2/doc/wiki/messy_code.png)
+![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/blob/1.1.0-1.19.2/doc/wiki/messy_code.png)
 
 ### Due to many factors that can cause garbled code, please check and adjust your computer configuration according to the following points. In theory, it can solve most garbled code problems caused by computer encoding errors:
 - Check the encoding of the project.
