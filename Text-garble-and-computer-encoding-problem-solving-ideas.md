@@ -14,7 +14,7 @@ Sometimes, due to some factors such as inconsistent or incorrect computer text e
 - Check the encoding of the IDE.
 > 1. In IntelliJ IDEA you can check the encoding of the project in the `File` -> `Settings` -> `Editor` -> `File Encodings`, and make sure that the `Project Encoding` is `UTF-8`.
 >
-> ![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/tree/1.1.0-1.19.2/doc/IDEA-Encoding.png)
+> ![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/blob/1.1.0-1.19.2/doc/IDEA-Encoding.png)
 >
 > 2. And then you can check the encoding of the IDE in the `Help` -> `Edit Custom VM Options`, ensure that these two lines of code are added to the IDE's configuration file:
 ``` plaintext
@@ -24,4 +24,4 @@ Sometimes, due to some factors such as inconsistent or incorrect computer text e
 - Check the encoding of the system.
 > For example, if your operating system is Windows 11, you can check the encoding of the system in `Control Panel` -> `Clock, Language, and Region` -> `Region` -> `Administrative` -> `Change system locale`, and use `Beta: Use Unicode UTF-8 for worldwide language support` instead of `Beta: Use Unicode UTF-8 for worldwide language support` like this:
 >
-> ![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/tree/1.1.0-1.19.2/doc/W11-region.png)
+> ![image](https://github.com/Jaffe2718/Fabric-Microphone-Text-Input/blob/1.1.0-1.19.2/doc/W11-region.png)
