@@ -2,12 +2,12 @@
 In this chapter, we will introduce the role of some advanced configurations, including the maximum size of the audio cache, the audio sample rate, and experimental error encoding repair related configuration features. You can fully maintain the default configuration for these features, which is also recommended. Of course, you can also change these configurations according to your actual needs. Note that it is important to be very careful when changing these configurations, as improper configurations can cause modules to work abnormally and even crash the game.
 
 ## audio cache size (unit: Byte)
-// unfinished
+This refers to the maximum size that a single recording can cache audio data, which affects the maximum length of a single recording.Warning, excessive maximum cache size can increase the burden on your computer, so it is recommended that non professionals maintain the default configuration.
 ## audio sample rate (unit: Hz)
-// unfinished
+Increasing the audio sampling rate appropriately can effectively improve the accuracy of recognition, but increasing the audio adoption rate can also increase the size of the audio cache per unit time, which has an impact on the maximum length of a single sentence language message. Warning, to set the audio sampling rate, you must check whether your computer's microphone supports recording at this sampling rate. It is recommended that non professionals maintain the default configuration
 ## error encoding repair (beta)
-// unfinished
+Sometimes, due to non-uniform computer encoding, garbled code can be caused. Through code repair, it may be possible to repair the garbled code problem caused by some encoding errors. However, theoretically, encoding errors can cause information loss and cannot be fully recovered. In addition, this error encoding repair function requires manual setting of the encoding format and the decoding format. This button is only a switch for the error code repair function, which is turned off by default. Warning, this function is experimental, and incorrect configuration may instead cause normal text.
 ## source encoding (beta)
-// unfinished
+When the `error encoding repair` function is enabled, it takes effect. It is a computer encoding format that recodes the repaired garbled code.
 ## destination encoding (beta)
-// unfinished
+When the `error encoding repair` function is enabled, it takes effect. It is used to re decode the encoding format of the re-encoded text that needs to be repaired.
